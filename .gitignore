@@ -1,5 +1,10 @@
-/subprojects/blueprint-compiler
-.flatpak
+# Build and packaging outputs
+_build/
+build-dir/
+.flatpak/
+.flatpak-builder/
 com.enoch02.iwe.flatpak
-__pycache__
-docs/REQUIREMENTS.md
+
+# Python
+__pycache__/
+*.pyc

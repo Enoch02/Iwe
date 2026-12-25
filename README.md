@@ -73,7 +73,25 @@ src/           Python package and Blueprint UI files
 tests/         Python tests and metadata checks
 ```
 
-Flatpak packaging is not available yet. It is restored before M0 is complete.
+## Flatpak
+
+Install the GNOME 50 runtime and SDK:
+
+```sh
+flatpak install flathub org.gnome.Platform//50 org.gnome.Sdk//50
+```
+
+Build and install the application from the repository root:
+
+```sh
+flatpak-builder --user --install --force-clean build-dir com.enoch02.iwe.json
+```
+
+Start the Flatpak:
+
+```sh
+flatpak run com.enoch02.iwe
+```
 
 ## Contributing
 
