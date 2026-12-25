@@ -2,3 +2,4 @@
 .flatpak
 com.enoch02.iwe.flatpak
 __pycache__
+docs/REQUIREMENTS.md
