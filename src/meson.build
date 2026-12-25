@@ -2,12 +2,9 @@ pkgdatadir = get_option('prefix') / get_option('datadir') / meson.project_name()
 moduledir = pkgdatadir / 'iwe'
 gnome = import('gnome')
 blueprints = custom_target('blueprints',
-  input: files(
-    'shortcuts-dialog.blp',
-    'window.blp',
-  ),
+  input: files('ui/window.blp'),
   output: '.',
-  command: [find_program('blueprint-compiler'), 'batch-compile', '--minify', '@OUTPUT@', '@CURRENT_SOURCE_DIR@', '@INPUT@'],
+  command: [find_program('blueprint-compiler'), 'batch-compile', '--minify', '@OUTPUT@', meson.current_source_dir() / 'ui', '@INPUT@'],
 )
 
 gnome.compile_resources('iwe',
@@ -36,9 +33,9 @@ configure_file(
 )
 
 iwe_sources = [
-  '__init__.py',
-  'main.py',
-  'window.py',
+  'iwe/__init__.py',
+  'iwe/main.py',
+  'iwe/window.py',
 ]
 
 install_data(iwe_sources, install_dir: moduledir)

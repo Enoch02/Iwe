@@ -3,6 +3,4 @@
 data/com.enoch02.iwe.desktop.in
 data/com.enoch02.iwe.metainfo.xml.in
 data/com.enoch02.iwe.gschema.xml
-src/main.py
-src/window.py
-src/window.blp
+src/ui/window.blp
