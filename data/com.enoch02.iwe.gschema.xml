@@ -1,5 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="iwe">
-	<schema id="com.enoch02.iwe" path="/com/enoch02/iwe/">
-	</schema>
+  <schema id="com.enoch02.iwe" path="/com/enoch02/iwe/">
+    <key name="font-family" type="s">
+      <default>''</default>
+      <summary>Document font family</summary>
+      <description>Font family for document text. An empty value uses the system UI font.</description>
+    </key>
+    <key name="font-size" type="i">
+      <range min="8" max="32"/>
+      <default>14</default>
+      <summary>Document font size</summary>
+      <description>Font size for document text in points.</description>
+    </key>
+    <key name="line-width" type="s">
+      <choices>
+        <choice value="narrow"/>
+        <choice value="comfortable"/>
+        <choice value="wide"/>
+        <choice value="full"/>
+      </choices>
+      <default>'comfortable'</default>
+      <summary>Document line width</summary>
+      <description>Maximum width of the document content column.</description>
+    </key>
+    <key name="theme" type="s">
+      <choices>
+        <choice value="system"/>
+        <choice value="light"/>
+        <choice value="dark"/>
+      </choices>
+      <default>'system'</default>
+      <summary>Application theme</summary>
+      <description>Theme for the application and document view. The system value follows the desktop preference.</description>
+    </key>
+    <key name="restore-session" type="b">
+      <default>true</default>
+      <summary>Restore previous tabs</summary>
+      <description>Reopen the previous session tabs on a normal launch.</description>
+    </key>
+  </schema>
 </schemalist>
