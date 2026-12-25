@@ -16,13 +16,15 @@ requirements, architecture, decisions, and roadmap.
 - GTK 4 and libadwaita
 - WebKitGTK 6.0
 - Python-Markdown
+- JustHTML 3.20.0 (pinned in `requirements.txt`)
 - Meson 1.0 or later
 - blueprint-compiler
 - gettext
 - desktop-file-utils and appstreamcli for the tests
 
 The `org.gnome.Sdk` 50 runtime provides these build dependencies. On other
-systems, install them with the package manager.
+systems, install the system dependencies with the package manager and install
+the pinned Python dependency with `python3 -m pip install -r requirements.txt`.
 
 ## Build and run
 

@@ -8,3 +8,4 @@ com.enoch02.iwe.flatpak
 # Python
 __pycache__/
 *.pyc
+docs/

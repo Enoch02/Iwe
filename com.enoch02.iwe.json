@@ -25,6 +25,20 @@
     ],
     "modules": [
         {
+            "name": "justhtml",
+            "buildsystem": "simple",
+            "build-commands": [
+                "python3 -c \"import os, sysconfig, zipfile; target = sysconfig.get_path('purelib', vars={'base': '/app', 'platbase': '/app'}); os.makedirs(target, exist_ok=True); zipfile.ZipFile('justhtml-3.20.0-py3-none-any.whl').extractall(target)\""
+            ],
+            "sources": [
+                {
+                    "type": "file",
+                    "url": "https://files.pythonhosted.org/packages/py3/j/justhtml/justhtml-3.20.0-py3-none-any.whl",
+                    "sha256": "ae9fac5b5c26e6c87a482a74dd6b8b13cadc8a0ee63561ce771d949004fa4c30"
+                }
+            ]
+        },
+        {
             "name": "iwe",
             "builddir": true,
             "buildsystem": "meson",
