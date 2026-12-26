@@ -1,0 +1,12 @@
+# Build and packaging outputs
+_build/
+build-dir/
+.flatpak/
+.flatpak-builder/
+com.enoch02.iwe.flatpak
+
+# Python
+__pycache__/
+*.pyc
+
+docs/

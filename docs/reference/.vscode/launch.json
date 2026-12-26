@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Ìwé",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${env:HOME}/.local/bin/iwe",
+      "console": "integratedTerminal",
+      "preLaunchTask": "Meson build and install",
+      "justMyCode": true
+    }
+  ]
+}

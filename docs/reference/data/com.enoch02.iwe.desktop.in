@@ -1,0 +1,15 @@
+[Desktop Entry]
+Name=Ìwé
+Comment=View Markdown documents
+Exec=iwe %U
+Icon=com.enoch02.iwe
+Terminal=false
+Type=Application
+Categories=Office;Viewer;
+MimeType=text/markdown;
+Keywords=Markdown;Viewer;Reader;
+StartupNotify=true
+# Launch through Exec so Flatpak can export opened files to the document
+# portal. D-Bus activation bypasses Flatpak's --file-forwarding wrapper and
+# hands the sandbox paths it cannot read.
+DBusActivatable=false

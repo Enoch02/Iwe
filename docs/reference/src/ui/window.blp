@@ -1,0 +1,34 @@
+using Gtk 4.0;
+using Adw 1;
+
+template $IweWindow: Adw.ApplicationWindow {
+  title: _("Ìwé");
+  default-width: 1200;
+  default-height: 900;
+
+  content: Adw.ToolbarView {
+    [top]
+    Adw.HeaderBar {}
+
+    content: Gtk.Overlay {
+      child: Gtk.Box {
+        orientation: vertical;
+
+        Adw.TabBar {
+          view: tabs;
+        }
+
+        Adw.TabView tabs {
+          vexpand: true;
+        }
+      }
+
+      [overlay]
+      Adw.StatusPage welcome {
+        icon-name: "com.enoch02.iwe";
+        title: _("Ìwé");
+        description: _("Open a Markdown file to start reading");
+      }
+    };
+  };
+}

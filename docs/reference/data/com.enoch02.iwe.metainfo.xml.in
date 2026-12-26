@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.enoch02.iwe</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Ìwé</name>
+  <summary>View Markdown documents</summary>
+  <description>
+    <p>Ìwé is a read-only Markdown viewer for the GNOME desktop. It shows local Markdown files in a clean, readable view and never changes them.</p>
+    <ul>
+      <li>Render tables, fenced code blocks, task lists, and local images</li>
+      <li>Search the document and jump to headings from the outline</li>
+      <li>Follow the system light and dark theme</li>
+      <li>Reload automatically when the file changes</li>
+      <li>Remember tabs and reading positions</li>
+    </ul>
+  </description>
+
+  <developer id="com.enoch02">
+    <name>Enoch Adesanya</name>
+  </developer>
+
+  <url type="homepage">https://github.com/Enoch02/Iwe</url>
+  <url type="vcs-browser">https://github.com/Enoch02/Iwe</url>
+  <url type="bugtracker">https://github.com/Enoch02/Iwe/issues</url>
+
+  <translation type="gettext">iwe</translation>
+  <launchable type="desktop-id">com.enoch02.iwe.desktop</launchable>
+  <provides>
+    <binary>iwe</binary>
+    <mediatype>text/markdown</mediatype>
+  </provides>
+  <content_rating type="oars-1.1" />
+
+  <branding>
+    <color type="primary" scheme_preference="light">#3584e4</color>
+    <color type="primary" scheme_preference="dark">#1a5fb4</color>
+  </branding>
+
+  <screenshots>
+    <screenshot type="default">
+      <image>https://raw.githubusercontent.com/Enoch02/Iwe/master/screenshots/0.png</image>
+      <caption>Welcome page</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://raw.githubusercontent.com/Enoch02/Iwe/master/screenshots/1.png</image>
+      <caption>Markdown document with outline sidebar</caption>
+    </screenshot>
+  </screenshots>
+
+  <releases>
+    <release version="0.0.1" date="2026-12-25">
+      <description>
+        <p>Initial development release of the rewrite.</p>
+      </description>
+    </release>
+  </releases>
+</component>
